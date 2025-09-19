@@ -1,0 +1,84 @@
+/* Write your CSS here */
+.app-container {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 100vh;
+}
+.cash-withdrawl-container {
+  background-color: #150b3e;
+  border-radius: 16px;
+  padding-top: 24px;
+  padding-right: 18px;
+  padding-left: 18px;
+  padding-bottom: 8px;
+  height: 50vh;
+  width: 50vw;
+}
+.user-details-conatiner {
+  display: flex;
+}
+.intial-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: #c7d2fe;
+  height: 48px;
+  width: 48px;
+  border-radius: 24px;
+}
+.intial {
+  color: #7c3aed;
+  font-family: roboto;
+  font-size: 20px;
+}
+.name {
+  color: #d4d2db;
+  font-family: Roboto;
+  font-size: 10px;
+  margin-left: 10px;
+}
+.balance-container {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 20px;
+}
+.your-balance {
+  color: #585076;
+  font-family: Roboto;
+  font-size: 20px;
+  font-weight: bold;
+  margin-top: 4px;
+}
+.balance {
+  color: #d4d2db;
+  font-family: Roboto;
+  font-weight: bold;
+  margin: 0px;
+  font-size: 20px;
+}
+.curreny {
+  color: #585076;
+  font-size: 20px;
+  font-weight: bold;
+}
+.withdraw {
+  color: #d4d2db;
+  font-family: Roboto;
+  font-size: 20px;
+  font-weight: bold;
+  margin-top: 16px;
+}
+.choose-sum {
+  color: #585076;
+  font-family: Roboto;
+  margin-bottom: 16px;
+  font-size: 20px;
+  font-weight: 600;
+}
+.denominations-list {
+  padding-left: 0px;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+}
